@@ -1,0 +1,259 @@
+[
+  {
+    "description": " Como usuario del sistema\n Quiero poder iniciar sesion en el sitio\n Para acceder a las Funcionalidades protegidas",
+    "elements": [
+      {
+        "description": "",
+        "id": "funcionalidades-de-login;login-exitoso-con-credenciales-validas",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Login exitoso con credenciales validas",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 114184899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "que el usuario esta en la pagina del login",
+            "match": {
+              "location": "step-definitions\\step.login.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2565621600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "el usuario ingresa el nombre de usuario \"tomsmith\"",
+            "match": {
+              "location": "step-definitions\\step.login.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9006800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "el usuario ingresa la contraseña \"SuperSecretPassword!\"",
+            "match": {
+              "location": "step-definitions\\step.login.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4663500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "click en el boton login",
+            "match": {
+              "location": "step-definitions\\step.login.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 297946599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "deberia ver el mensaje \"You logged into a secure area!\"",
+            "match": {
+              "location": "step-definitions\\step.login.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20485099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login-practica",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "funcionalidades-de-login;login-faliido-con-credenciales-invalidas",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "Login faliido con credenciales invalidas",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 90788000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "que el usuario esta en la pagina del login",
+            "match": {
+              "location": "step-definitions\\step.login.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2232471399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "ingresa usuario no valido y presiona el botón \"Login\"",
+            "match": {
+              "location": "step-definitions\\step.login.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 322279800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "debe permanecer en la página de login",
+            "match": {
+              "location": "step-definitions\\step.login.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20040799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "debe ver mensaje de error de credenciales inválidas",
+            "match": {
+              "location": "step-definitions\\step.login.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4183399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login-practica",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "funcionalidades-de-login;login-fallido-con-alguna-credencial-vacia",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "Login fallido con alguna credencial vacia",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 112548800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "que el usuario esta en la pagina del login",
+            "match": {
+              "location": "step-definitions\\step.login.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2011971899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "ingresa usuario \"pepito2\" y clave \"\" y presiona el botón \"Login\"",
+            "match": {
+              "location": "step-definitions\\step.login.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 324706000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "debe permanecer en la página de login",
+            "match": {
+              "location": "step-definitions\\step.login.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11713200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "debe ver mensaje de error de credenciales inválidas",
+            "match": {
+              "location": "step-definitions\\step.login.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4305999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login-practica",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "funcionalidades-de-login",
+    "line": 3,
+    "keyword": "Feature",
+    "name": "Funcionalidades de Login",
+    "tags": [
+      {
+        "name": "@login-practica",
+        "line": 1
+      }
+    ],
+    "uri": "features\\login.feature"
+  }
+]
